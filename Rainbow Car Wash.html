@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rainbow Car Wash | Car Wash & Auto Detailing in Hicksville, NY</title>
+<meta name="claude:search" content="Website for Rainbow Car Wash, a family-owned full-service car wash and auto detailing center in Hicksville, New York. Has a $10 night wash, prepaid wash deals with a savings picker, a dirty-to-clean car slider, how it works, FAQ, hours and directions. Glossy blue water-and-bubbles design with a rainbow brush curtain.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f8fc;--ink:#08183a;--mute:#475a78;--card:#fff;--line:#d3e0ee;--navy:#061633;--aqua:#19c3e6;--blue:#1f6bff;--sun:#ffd23f;--link:#0b55d6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#081224;--ink:#eef4fb;--mute:#9db0cb;--card:#0e1d38;--line:#223455;--link:#7fb2ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#081224;--ink:#eef4fb;--mute:#9db0cb;--card:#0e1d38;--line:#223455;--link:#7fb2ff;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:4rem;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;line-height:1.05;margin:0}
+h2{font-size:clamp(2rem,5vw,3.2rem);letter-spacing:-.02em;margin-bottom:.6rem}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 1.25rem}
+.sec{padding:4.5rem 0}
+.sub{color:var(--mute);max-width:36rem;margin:0 0 2rem}
+.btn{display:inline-block;background:var(--sun);color:#1a1400;padding:.85rem 1.5rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--sun);cursor:pointer;font-size:1rem;font-family:inherit}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 80% 0,#1b8fe8 0,#0b3a9a 45%,#061633 100%);color:#fff;position:relative;overflow:hidden}
+.top{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;align-items:center;justify-content:space-between;padding:1rem 0;position:relative;z-index:2}
+.logo{font:800 1.4rem "Bricolage Grotesque",sans-serif;color:#fff;text-decoration:none}
+nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+nav a{color:#fff;text-decoration:none;font-weight:600;opacity:.9}
+nav a:hover{text-decoration:underline}
+.heroin{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:center;padding:2.5rem 0 5rem;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.8rem,8vw,5.4rem);font-weight:800;letter-spacing:-.03em}
+.hero .lead{font-size:1.2rem;max-width:32rem;margin:1.2rem 0 1.6rem;color:#d6e6fb}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.status{display:inline-block;margin-top:1.4rem;font-weight:600;color:#d6e6fb}
+.status::before{content:"";display:inline-block;width:.7rem;height:.7rem;border-radius:50%;background:#9aa;margin-right:.5rem}
+.status.open::before{background:#3ddc84}.status.closed::before{background:#ff6b5e}
+.badge{position:absolute;right:0;top:-.6rem;background:var(--sun);color:#1a1400;border-radius:50%;width:6.2rem;height:6.2rem;display:grid;place-items:center;text-align:center;font:800 .85rem/1.1 "Bricolage Grotesque",sans-serif;transform:rotate(10deg);z-index:3}
+.badge b{display:block;font-size:1.9rem}
+.carbox{position:relative;padding-top:1.5rem}
+.carbox svg{width:100%;height:auto;display:block;filter:drop-shadow(0 24px 24px rgba(0,0,0,.35))}
+.shine{position:absolute;inset:1.5rem 0 0;overflow:hidden;pointer-events:none;border-radius:20px}
+.shine::after{content:"";position:absolute;top:0;bottom:0;width:30%;left:-40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-18deg)}
+.bub{position:absolute;bottom:-40px;border-radius:50%;border:2px solid rgba(255,255,255,.55);background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.7),rgba(255,255,255,.08) 60%);z-index:1}
+@media (prefers-reduced-motion:no-preference){
+.bub{animation:up linear infinite}@keyframes up{to{transform:translateY(-130vh)}}
+.shine::after{animation:sweep 1.6s .8s ease-out 1 forwards}@keyframes sweep{to{left:130%}}}
+/* brush curtain */
+.curtain{display:flex;height:70px;margin-top:-1px;background:var(--navy)}
+.curtain i{flex:1;border-radius:0 0 40px 40px;margin:0 1px;height:calc(40px + var(--h)*10px)}
+/* steps */
+.steps{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.4rem;position:relative}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;margin-bottom:.8rem}
+.steps h3{font-size:1.35rem;margin-bottom:.3rem}.steps p{margin:0;color:var(--mute)}
+/* services */
+.grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1.6rem}
+.card h3{font-size:1.5rem;margin-bottom:.5rem}
+.card ul{margin:.8rem 0 0;padding-left:1.2rem;color:var(--mute)}
+.card.hl{background:linear-gradient(160deg,#1f6bff,#0a3ea8);color:#fff;border:0}
+.card.hl ul{color:#dbe8ff}.card.hl a{color:#fff}
+/* slider */
+.ba{background:var(--navy);color:#fff}
+.ba .sub{color:#b9cbe6}
+.cmp{position:relative;max-width:760px;margin:0 auto;border-radius:24px;overflow:hidden;background:linear-gradient(#8fd3f4,#e8f6ff 70%,#9aa7b3 70%);aspect-ratio:5/2.4;--p:50%}
+.cmp svg{position:absolute;inset:0;width:100%;height:100%}
+.cmp .clean{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--p);width:3px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.4)}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.tag{position:absolute;top:.8rem;font-weight:600;background:rgba(6,22,51,.75);padding:.2rem .7rem;border-radius:99px;font-size:.9rem;z-index:2}
+/* deals */
+.big{background:linear-gradient(120deg,var(--sun),#ffb703);color:#1a1400;border-radius:26px;padding:1.8rem;display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;margin-bottom:1rem}
+.big strong{font:800 clamp(3.4rem,11vw,6rem)/1 "Bricolage Grotesque",sans-serif}
+.big h3{font-size:1.8rem}
+.pick{display:flex;gap:.6rem;margin:1rem 0}
+.pick button{flex:1;padding:.8rem;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:600 1rem Figtree,sans-serif;cursor:pointer}
+.pick button[aria-pressed="true"]{border-color:var(--blue);background:var(--blue);color:#fff}
+.out{font:800 clamp(2.2rem,6vw,3.2rem)/1.1 "Bricolage Grotesque",sans-serif}
+.fine{color:var(--mute);font-size:.95rem;margin-top:1rem}
+/* why */
+.why{display:grid;gap:1.2rem 2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.why h3{font-size:1.25rem;margin-bottom:.2rem;border-left:5px solid var(--aqua);padding-left:.7rem}
+.why p{margin:0;color:var(--mute);padding-left:.95rem}
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem 1.3rem;margin-bottom:.7rem;max-width:46rem}
+summary{font-weight:600;cursor:pointer}
+details p{margin:.6rem 0 0;color:var(--mute)}
+/* visit */
+.visit{display:grid;gap:2rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+table{border-collapse:collapse;width:100%;max-width:26rem}
+td{padding:.4rem 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right}
+address{font-style:normal;font-size:1.25rem;margin-bottom:1rem}
+.bottom{background:linear-gradient(120deg,var(--blue),#0a3ea8);color:#fff;text-align:center;padding:3.5rem 1.25rem}
+.bottom h2{margin-bottom:1rem}
+footer{background:var(--navy);color:#cfe0f7;padding:1.5rem 0 5rem;font-size:.95rem}
+footer a{color:#fff}
+.call{position:fixed;left:1rem;right:1rem;bottom:calc(env(safe-area-inset-bottom,0px) + .8rem);text-align:center;z-index:9;box-shadow:0 8px 24px rgba(0,0,0,.35);display:none}
+@media (max-width:640px){.call{display:block}.badge{position:static;transform:none;margin-bottom:1rem}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+<div class="wrap">
+<div class="top">
+<a class="logo" href="#top">Rainbow Car Wash</a>
+<nav aria-label="Main"><a href="#how">How it works</a><a href="#services">Services</a><a href="#deals">Deals</a><a href="#faq">FAQ</a><a href="#visit">Visit</a></nav>
+</div>
+<div class="heroin">
+<div>
+<div class="badge"><div><b>$10</b>night wash<br>5 pm on</div></div>
+<h1>Drive in dusty. Drive out shining.</h1>
+<p class="lead">Full-service car wash and auto detailing in Hicksville. Family-owned, hand wash on request, and a free estimate for any job.</p>
+<div class="cta"><a class="btn" href="https://www.google.com/maps?daddr=225+W+Old+Country+Rd++Hicksville+NY+11801+US">Get directions</a><a class="btn ghost" href="tel:+15165957217">(516) 595-7217</a></div>
+<span class="status" id="status">Open daily 8 am to 7 pm</span>
+</div>
+<div class="carbox">
+<svg viewBox="0 0 400 160" role="img" aria-label="Shiny blue car"><use href="#car" style="--c:#1f6bff;--g:#7fd0ff"/></svg>
+<div class="shine"></div>
+</div>
+</div>
+</div>
+<div class="curtain" id="curtain" aria-hidden="true"></div>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="car"><path fill="var(--c)" d="M20 110Q20 90 50 85L110 82Q140 50 190 48L260 48Q300 52 325 82L365 88Q385 92 385 110L385 124L20 124Z"/>
+<path fill="var(--g)" opacity=".85" d="M125 82Q148 58 190 56L205 56L205 82ZM215 56L258 56Q285 60 303 82L215 82Z"/>
+<path fill="#fff" opacity=".35" d="M60 95L350 95L350 99L60 99Z"/>
+<circle cx="95" cy="124" r="27" fill="#0a0f1c"/><circle cx="95" cy="124" r="12" fill="#cfd8e3"/>
+<circle cx="310" cy="124" r="27" fill="#0a0f1c"/><circle cx="310" cy="124" r="12" fill="#cfd8e3"/></g>
+</defs></svg>
+
+<main>
+<section class="sec" id="how"><div class="wrap">
+<h2>Your wash, start to finish</h2>
+<p class="sub">Pull in, hand over the keys, and we take it from there.</p>
+<ol class="steps">
+<li><h3>Pull in</h3><p>Choose a full-service wash, a hand wash, or ask for a detailing estimate. Estimates are free.</p></li>
+<li><h3>We wash</h3><p>Our trained team cleans the exterior and the interior of your car.</p></li>
+<li><h3>We dry and polish</h3><p>Wax and polish are available to bring back that shine.</p></li>
+<li><h3>Drive out clean</h3><p>Back on the road with a car that looks the way it should.</p></li>
+</ol></div></section>
+
+<section class="sec" id="services" style="padding-top:0"><div class="wrap">
+<h2>Washes and detailing</h2>
+<p class="sub">Whatever your car has been through, we have a way to bring it back.</p>
+<div class="grid">
+<div class="card"><h3>Full-service wash</h3><p>The everyday clean for your car, inside and out.</p><ul><li>Exterior wash</li><li>Interior cleaning</li><li>Prepay discounts apply</li></ul></div>
+<div class="card"><h3>Hand wash</h3><p>Prefer a gentler touch? Ask for a hand wash and our team will do it by hand.</p><ul><li>Available upon request</li><li>Great for new or special cars</li></ul></div>
+<div class="card hl"><h3>Auto detailing</h3><p>Interior and exterior cleaned, waxed and polished until it shines.</p><ul><li>Wax and polish</li><li>Deep interior and exterior clean</li><li><a href="https://www.rainbowcarwashny.com/detailing">See detailing services</a></li></ul></div>
+</div></div></section>
+
+<section class="sec ba"><div class="wrap">
+<h2>See the difference</h2>
+<p class="sub">Drag the slider to wash the car.</p>
+<div class="cmp" id="cmp">
+<svg viewBox="0 0 400 160" preserveAspectRatio="xMidYMid slice"><use href="#car" style="--c:#8a7a66;--g:#a79b8c"/><g fill="#5b4a38" opacity=".7"><circle cx="70" cy="100" r="6"/><circle cx="140" cy="92" r="4"/><circle cx="230" cy="104" r="7"/><circle cx="300" cy="96" r="5"/><circle cx="350" cy="106" r="6"/><circle cx="180" cy="110" r="4"/></g></svg>
+<svg class="clean" viewBox="0 0 400 160" preserveAspectRatio="xMidYMid slice"><use href="#car" style="--c:#1f6bff;--g:#bfe9ff"/></svg>
+<span class="tag" style="left:.8rem">Clean</span><span class="tag" style="right:.8rem">Dirty</span>
+<div class="bar"></div>
+<input type="range" min="0" max="100" value="50" aria-label="Reveal the clean car" id="rng">
+</div></div></section>
+
+<section class="sec" id="deals"><div class="wrap">
+<h2>Deals that keep you rolling</h2>
+<p class="sub">Wash more, pay less. Prepay deals apply to full service only.</p>
+<div class="big"><div><h3>Exterior night wash</h3><p style="margin:0">Every day from 5 pm to closing</p></div><strong>$10</strong></div>
+<div class="grid">
+<div class="card"><h3>Prepay and save</h3>
+<div class="pick" role="group" aria-label="Choose a plan"><button aria-pressed="true" data-p="5">Prepay 5</button><button aria-pressed="false" data-p="10">Prepay 10</button></div>
+<div class="out" id="out">6 washes</div><p id="why" style="margin:.3rem 0 0;color:var(--mute)">Pay for 5, get the 6th free.</p>
+<p class="fine">Call (516) 595-7217 for details.</p></div>
+<div class="card"><h3>Gift cards</h3><p>The easy gift for anyone with a car. Gift cards are available at the wash. Ask our team.</p></div>
+<div class="card"><h3>Thank you discounts</h3><p>Discounts for military, fire and law enforcement. Just ask when you arrive.</p></div>
+</div></div></section>
+
+<section class="sec" style="padding-top:0"><div class="wrap">
+<h2>Why drivers pick Rainbow</h2><p class="sub">A local wash that treats your car like ours.</p>
+<div class="why">
+<div><h3>Family-owned</h3><p>A local business with years of experience washing and polishing cars.</p></div>
+<div><h3>Trained staff</h3><p>A fully equipped team that gets the job done right.</p></div>
+<div><h3>Open every day</h3><p>8 am to 7 pm, Monday through Sunday, weather permitting.</p></div>
+<div><h3>Free estimates</h3><p>Know the price before we start, with no charge for the quote.</p></div>
+<div><h3>Hablamos Español</h3><p>Nuestro equipo habla español y con gusto le atiende.</p></div>
+<div><h3>Easy to find</h3><p>On West Old Country Road in Hicksville.</p></div>
+</div></div></section>
+
+<section class="sec" id="faq" style="padding-top:0"><div class="wrap">
+<h2>Good to know</h2>
+<details><summary>Can I get a hand wash?</summary><p>Yes. Hand wash is available upon request. Just ask the team when you pull in.</p></details>
+<details><summary>What is the night wash?</summary><p>It is an exterior wash for $10, available every day from 5 pm until closing.</p></details>
+<details><summary>How do prepaid washes work?</summary><p>Prepay for 5 washes and the 6th is free. Prepay for 10 and get 3 more free. This applies to full service only. Call us for details.</p></details>
+<details><summary>Do you offer discounts?</summary><p>Yes, for military, fire and law enforcement.</p></details>
+<details><summary>Do I need an appointment?</summary><p>Just stop by during opening hours. For a detailing job, ask for a free estimate or call first.</p></details>
+<details><summary>What if the weather is bad?</summary><p>Hours are subject to weather conditions, so call before you head over on a stormy day.</p></details>
+</div></section>
+
+<section class="sec" id="visit" style="background:var(--card);border-top:1px solid var(--line)"><div class="wrap">
+<h2>Visit us</h2>
+<div class="visit">
+<div><address>225 W Old Country Rd<br>Hicksville, NY 11801</address>
+<p><a href="tel:+15165957217">(516) 595-7217</a><br><a href="mailto:rainbowcarwash11801@gmail.com">rainbowcarwash11801@gmail.com</a></p>
+<a class="btn" style="background:var(--blue);border-color:var(--blue);color:#fff" href="https://www.google.com/maps?daddr=225+W+Old+Country+Rd++Hicksville+NY+11801+US">Get directions</a></div>
+<div><table aria-label="Hours">
+<tr><td>Monday</td><td>8 am to 7 pm</td></tr><tr><td>Tuesday</td><td>8 am to 7 pm</td></tr><tr><td>Wednesday</td><td>8 am to 7 pm</td></tr><tr><td>Thursday</td><td>8 am to 7 pm</td></tr><tr><td>Friday</td><td>8 am to 7 pm</td></tr><tr><td>Saturday</td><td>8 am to 7 pm</td></tr><tr><td>Sunday</td><td>8 am to 7 pm</td></tr></table>
+<p class="fine">Hours are subject to weather conditions.</p></div>
+</div></div></section>
+
+<section class="bottom"><h2>Your car is waiting for its shine.</h2><a class="btn" href="tel:+15165957217">Call (516) 595-7217</a></section>
+</main>
+<footer><div class="wrap">© 2026 Rainbow Car Wash, 225 W Old Country Rd, Hicksville, NY 11801. <a href="https://www.rainbowcarwashny.com/">rainbowcarwashny.com</a></div></footer>
+<a class="btn call" href="tel:+15165957217">Call now</a>
+
+<script>
+(function(){
+var cols=['#e8392d','#f08a1c','#f2c200','#1fa968','#19c3e6','#2b6fe0','#7b3fc4'],c=document.getElementById('curtain'),i,e;
+for(i=0;i<28;i++){e=document.createElement('i');e.style.background=cols[i%7];e.style.setProperty('--h',(i*5%4)+1);c.appendChild(e)}
+var h=document.querySelector('.hero');
+for(i=0;i<14;i++){e=document.createElement('span');e.className='bub';var s=10+Math.random()*34;
+e.style.cssText='width:'+s+'px;height:'+s+'px;left:'+Math.random()*100+'%;animation-duration:'+(9+Math.random()*10)+'s;animation-delay:-'+Math.random()*12+'s';h.appendChild(e)}
+var r=document.getElementById('rng'),m=document.getElementById('cmp');
+r.addEventListener('input',function(){m.style.setProperty('--p',r.value+'%')});
+var P={5:['6 washes','Pay for 5, get the 6th free.'],10:['13 washes','Pay for 10, get 3 more free.']},bs=document.querySelectorAll('.pick button');
+bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed','false')});b.setAttribute('aria-pressed','true');var v=P[b.dataset.p];document.getElementById('out').textContent=v[0];document.getElementById('why').textContent=v[1]})});
+try{var hr=parseInt(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',hour:'numeric',hour12:false}).format(new Date()),10)%24,el=document.getElementById('status');
+if(hr>=8&&hr<19){el.className='status open';el.textContent='Open now until 7 pm (weather permitting)'}else{el.className='status closed';el.textContent='Closed now. Open daily 8 am to 7 pm'}}catch(x){}
+})();
+</script>
+</body>
+</html>
